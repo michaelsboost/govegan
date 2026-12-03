@@ -1,12 +1,12 @@
 {
-  "theme_color": "transparent",
+  "theme_color": "#030303",
   "background_color": "#030303",
   "display": "standalone",
   "start_url": "./index.html",
   "lang": "en-US",
   "name": "Go Vegan",
   "short_name": "Go Vegan",
-  "description": "A source-backed guide to vegan products, ingredients, animal use, environmental impact, alternatives, recipes, nutrition and practical transition planning.",
+  "description": "See the reality of animal exploitation, explore evidence and documentaries, and take action for animals with practical vegan and advocacy resources.",
   "icons": [
     {
       "src": "./imgs/logo-192x192.png",

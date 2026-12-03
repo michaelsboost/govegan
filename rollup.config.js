@@ -1,15 +1,12 @@
 import terser from '@rollup/plugin-terser';
-
 export default {
-  input: 'src/script.js', // entry point to your Javascript
-  output: {
-    file: 'dist/script.js',
-    format: 'iife', // Immediately Invoked Function Expression, suitable for <script> tags
-    name: 'govegan'
-  },
-  plugins: [
-    
-    
-    terser({ maxWorkers: 1 }) // minifies the JavaScript
-  ]
+    input: 'src/script.js', // entry point to your Javascript
+    output: {
+        file: 'dist/script.js',
+        format: 'iife', // Immediately Invoked Function Expression, suitable for <script> tags
+        name: 'govegan'
+    },
+    plugins: [
+        terser({ maxWorkers: 1 }) // minifies the JavaScript
+    ]
 };
