@@ -67,9 +67,6 @@ ALPINE APP
           <button type="button" @click="shareApp()" class="icon-button header-share-button" aria-label="Share Go Vegan" title="Share Go Vegan">
             <span aria-hidden="true">📤</span>
           </button>
-          <a href="https://michaelsboost-store.creator-spring.com/listing/all-life-is-connected-go-veg?product=2405" target="_blank" rel="noopener noreferrer" class="icon-button header-store-button" aria-label="Store" title="Store">
-            <span aria-hidden="true">👕</span>
-          </a>
           <button type="button" @click.stop="toggleMoreDrawer()" class="icon-button hamburger-button" :class="{'active': moreOpen}" :aria-label="moreOpen ? 'Close navigation menu' : 'Open navigation menu'" :aria-expanded="moreOpen" aria-controls="more-drawer">
             <span aria-hidden="true"><i></i><i></i><i></i></span>
           </button>
@@ -1494,7 +1491,6 @@ ALPINE APP
       <a href="https://michaelsboost.com/unseen/" target="_blank" rel="noopener noreferrer" role="menuitem" @click="moreOpen = false"><span class="drawer-icon" aria-hidden="true">↗</span> Unseen</a>
           
       <button type="button" @click="shareApp(); moreOpen = false" class="tiny-share-menu-item" role="menuitem"><span class="drawer-icon" aria-hidden="true">📤</span> Share Go Vegan</button>
-      <a href="https://michaelsboost-store.creator-spring.com/listing/all-life-is-connected-go-veg?product=2405" target="_blank" rel="noopener noreferrer" role="menuitem"><span class="drawer-icon" aria-hidden="true">◆</span> Go Vegan Store</a>
       <a href="https://michaelsboost.com/donate" target="_blank" rel="noopener noreferrer" role="menuitem" class="donate-menu-item">
           <span class="drawer-icon drawer-heart" aria-hidden="true">♥</span> Donate
       </a>
