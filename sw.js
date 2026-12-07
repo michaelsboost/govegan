@@ -6,7 +6,7 @@ const { CacheableResponsePlugin } = workbox.cacheableResponse;
 const { ExpirationPlugin } = workbox.expiration;
 const { clientsClaim, skipWaiting } = workbox.core;
 // Define cache name dynamically based on the project name
-const cacheName = 'GoVegan-cache-v3.0.0-release';
+const cacheName = 'GoVegan-cache-v3.0.0-release-resources-1796609519';
 // Force update when a new service worker is available
 self.addEventListener('install', (event) => {
     self.skipWaiting(); // Immediately apply new service worker

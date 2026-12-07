@@ -814,6 +814,7 @@ document.addEventListener('alpine:init', function () {
             meatCategory: 'All',
             meatEntries: MEAT_HEALTH_ENTRIES,
             resourceCategory: 'All',
+            documentaryTopic: 'All',
             resourceCardSize: 'large',
             evidenceQuery: '',
             evidenceCategory: 'All',
@@ -855,59 +856,83 @@ document.addEventListener('alpine:init', function () {
             homeVideos: [
                 {
                     title: '3 Minute Movie',
-                    label: 'The three-minute challenge',
+                    label: 'Animal exploitation · The three-minute challenge',
                     description: 'Give this just three minutes. Watch what our purchases make possible, then decide whether looking away is still an honest option.',
                     warning: 'Content warning: graphic footage of animal suffering and killing.',
                     thumbnail: 'imgs/resources/documentaries/three-minute-movie.jpg',
                     embed: 'https://iframe.mediadelivery.net/embed/245757/a3428333-9a5e-4105-a2e0-1e8c176fb938?autoplay=false&loop=false&muted=false&preload=true&responsive=true&password=LIVES'
                 },
-                {
-                    title: '12-Minute Look Behind the Industry',
-                    label: 'Short film · 12 minutes',
-                    description: 'A short behind-the-scenes look at the animal agriculture system behind commonly consumed meat.',
-                    warning: 'Content warning: footage may include animal suffering and killing.',
-                    thumbnail: 'https://img.youtube.com/vi/jhBWDzkqEPY/hqdefault.jpg',
-                    externalUrl: 'https://www.youtube.com/watch?v=jhBWDzkqEPY',
-                    embed: null, externalOnly: true
-                },
-                {
-                    title: 'The Most Important Speech',
-                    label: 'Gary Yourofsky · Full lecture',
-                    description: 'The July 8, 2010 Georgia Tech lecture directly confronts the moral excuses used to defend animal exploitation.',
-                    warning: 'Content warning: includes graphic footage. YouTube requires this video to be watched on its platform.',
-                    thumbnail: 'https://img.youtube.com/vi/U5hGQDLprA8/hqdefault.jpg',
-                    externalUrl: 'https://www.youtube.com/watch?v=U5hGQDLprA8',
-                    embed: null, externalOnly: true
-                },
+                {"title": "Maximum Tolerated Dose", "label": "Animal experimentation · Official trailer", "description": "Examines laboratory animal experimentation through the experiences of former laboratory workers.", "warning": "May contain disturbing material.", "thumbnail": "imgs/resources/documentaries/maximum-tolerated-dose-preview.jpg", "externalUrl": "https://vimeo.com/18220944", "embed": "https://player.vimeo.com/video/18220944", "externalOnly": false, "informationOnly": false},
+                {"title": "The Animal People", "label": "Activism & legal repression · Official trailer", "description": "Follows animal rights activists facing federal prosecution over their campaign against animal testing.", "warning": "May contain disturbing material.", "thumbnail": "imgs/resources/documentaries/the-animal-people.jpg", "externalUrl": "https://vimeo.com/396986683", "embed": "https://player.vimeo.com/video/396986683", "externalOnly": false, "informationOnly": false},
+                {"title": "Behind the Mask", "label": "Animal liberation activism · Full documentary (external)", "description": "Explores animal liberation activism and the controversy surrounding direct action.", "warning": "May contain disturbing material.", "thumbnail": "imgs/resources/documentaries/behind-the-mask-preview.jpg", "externalUrl": "https://watch.unchainedtv.com/documentaries/videos/behind-the-mask", "embed": null, "externalOnly": true, "informationOnly": false},
                 {
                     title: 'Dominion',
-                    label: 'Full documentary',
+                    label: 'Industrial animal exploitation · Full documentary',
                     description: 'Hidden-camera and drone footage examines how animals are used across food, clothing, entertainment and research industries.',
                     warning: 'Content warning: prolonged graphic footage of animal suffering and killing.',
                     thumbnail: 'imgs/resources/resource-dominion.jpg',
                     externalUrl: 'https://www.youtube.com/watch?v=LQRAfJyEsko',
                     embed: null, externalOnly: true
                 },
+                {"title": "The Ghosts in Our Machine", "label": "Animal commodification · Official trailer", "description": "Follows photographer Jo-Anne McArthur documenting animals used by human industries.", "warning": "May contain disturbing material.", "thumbnail": "imgs/resources/documentaries/the-ghosts-in-our-machine.jpg", "externalUrl": "https://vimeo.com/59741668", "embed": "https://player.vimeo.com/video/59741668", "externalOnly": false, "informationOnly": false},
+                { title: 'Blackfish', label: 'Marine captivity · Official trailer', description: 'Examines the lives of captive orcas and the ethics of marine entertainment.', warning: "", thumbnail: 'imgs/resources/documentaries/blackfish.jpg', embed: "https://www.youtube-nocookie.com/embed/G93beiYiE74?rel=0" },
+                {"title": "Dealing Dogs", "label": "Animals sold to laboratories · Full documentary", "description": "Investigates the trade in dogs supplied to research laboratories.", "warning": "May contain disturbing material.", "thumbnail": "imgs/resources/documentaries/dealing-dogs-preview.jpg", "externalUrl": "https://www.youtube.com/watch?v=pyrhb-bwEhk", "embed": "https://www.youtube-nocookie.com/embed/pyrhb-bwEhk", "externalOnly": false, "informationOnly": false},
+                {"title": "Lion Ark", "label": "Circus exploitation · Official trailer", "description": "Documents the rescue of lions from circuses in Bolivia.", "warning": "May contain disturbing material.", "thumbnail": "imgs/resources/documentaries/lion-ark-preview.jpg", "externalUrl": "https://www.youtube.com/watch?v=OrLtcD9aqtg", "embed": "https://www.youtube-nocookie.com/embed/OrLtcD9aqtg", "externalOnly": false, "informationOnly": false},
+                {"title": "Madonna of the Mills", "label": "Commercial breeding · Official trailer", "description": "Examines puppy mills and efforts to rescue breeding dogs.", "warning": "May contain disturbing material.", "thumbnail": "imgs/resources/documentaries/madonna-of-the-mills-preview.jpg", "externalUrl": "https://vimeo.com/6223784", "embed": "https://player.vimeo.com/video/6223784", "externalOnly": false, "informationOnly": false},
+                {
+                    title: 'Seaspiracy',
+                    label: 'Marine exploitation · Official Netflix trailer',
+                    description: 'An investigation into industrial fishing, marine destruction and the animals hidden behind the word “seafood.”',
+                    warning: 'Content warning: footage of marine animals being harmed and killed.',
+                    thumbnail: 'imgs/resources/documentaries/seaspiracy-preview.jpg',
+                    embed: 'https://www.youtube-nocookie.com/embed/1Q5CXN7soQg?rel=0'
+                },
                 {
                     title: 'Earthlings',
-                    label: 'Full documentary',
+                    label: 'Systemic animal exploitation · Full documentary',
                     description: 'Narrated by Joaquin Phoenix, this landmark film documents animal use in food, clothing, entertainment, research and the pet trade.',
                     warning: 'Content warning: prolonged graphic footage of animal suffering and killing.',
                     thumbnail: 'imgs/resources/resource-earthlings.jpg',
                     embed: 'https://www.youtube-nocookie.com/embed/3XrY2TP0ZyU?rel=0'
                 },
                 {
+                    title: 'SLAY',
+                    label: 'Fashion · Official trailer',
+                    description: 'Examines animal-derived materials, exploitation and environmental impacts in the fashion industry.',
+                    warning: "",
+                    thumbnail: 'imgs/resources/documentaries/slay.jpg',
+                    embed: 'https://player.vimeo.com/video/733661096'
+                },
+                {
+                    title: '12-Minute Look Behind the Industry',
+                    label: 'Animal agriculture · Short film · 12 minutes',
+                    description: 'A short behind-the-scenes look at the animal agriculture system behind commonly consumed meat.',
+                    warning: 'Content warning: footage may include animal suffering and killing.',
+                    thumbnail: 'imgs/resources/documentaries/12-minute-look-behind-the-industry-preview.jpg',
+                    externalUrl: 'https://www.youtube.com/watch?v=jhBWDzkqEPY',
+                    embed: null, externalOnly: true
+                },
+                {
+                    title: 'The Most Important Speech',
+                    label: 'Animal ethics · Gary Yourofsky · Full lecture',
+                    description: 'The July 8, 2010 Georgia Tech lecture directly confronts the moral excuses used to defend animal exploitation.',
+                    warning: 'Content warning: includes graphic footage. YouTube requires this video to be watched on its platform.',
+                    thumbnail: 'imgs/resources/documentaries/the-most-important-speech-preview.jpg',
+                    externalUrl: 'https://www.youtube.com/watch?v=U5hGQDLprA8',
+                    embed: null, externalOnly: true
+                },
+                {
                     title: 'Land of Hope and Glory',
-                    label: 'Full documentary',
+                    label: 'Animal agriculture · Full documentary',
                     description: 'Footage gathered across roughly 100 UK facilities confronts the claim that routine animal farming is harmless when it happens close to home.',
                     warning: 'Content warning: prolonged graphic footage of animal suffering and killing.',
-                    thumbnail: 'https://img.youtube.com/vi/dvtVkNofcq8/maxresdefault.jpg',
+                    thumbnail: 'imgs/resources/documentaries/land-of-hope-and-glory-preview.jpg',
                     embed: 'https://www.youtube-nocookie.com/embed/dvtVkNofcq8?rel=0'
                 },
                 { title: 'MILKED', label: 'Dairy industry · Official trailer', description: 'Investigates dairy farming in New Zealand and questions the industry’s environmental and animal-welfare impacts.', warning: "", thumbnail: 'imgs/resources/documentaries/milked.jpg', embed: "https://www.youtube-nocookie.com/embed/Y_ywYRRcLK4?rel=0" },
                 {
                     title: 'Cowspiracy',
-                    label: 'Official trailer',
+                    label: 'Environmental impact · Official trailer',
                     description: 'An investigation into animal agriculture’s environmental cost and why major environmental organizations have often avoided confronting it.',
                     warning: '',
                     thumbnail: 'imgs/resources/resource-cowspiracy.jpg',
@@ -922,23 +947,6 @@ document.addEventListener('alpine:init', function () {
                     embed: 'https://www.youtube-nocookie.com/embed/Kcjsr5O8qH0?rel=0'
                 },
                 {
-                    title: 'Seaspiracy',
-                    label: 'Official Netflix trailer',
-                    description: 'An investigation into industrial fishing, marine destruction and the animals hidden behind the word “seafood.”',
-                    warning: 'Content warning: footage of marine animals being harmed and killed.',
-                    thumbnail: 'https://img.youtube.com/vi/1Q5CXN7soQg/maxresdefault.jpg',
-                    embed: 'https://www.youtube-nocookie.com/embed/1Q5CXN7soQg?rel=0'
-                },
-                { title: 'Blackfish', label: 'Marine captivity · Official trailer', description: 'Examines the lives of captive orcas and the ethics of marine entertainment.', warning: "", thumbnail: 'imgs/resources/documentaries/blackfish.jpg', embed: "https://www.youtube-nocookie.com/embed/G93beiYiE74?rel=0" },
-                {
-                    title: 'SLAY',
-                    label: 'Fashion · Official trailer',
-                    description: 'Examines animal-derived materials, exploitation and environmental impacts in the fashion industry.',
-                    warning: "",
-                    thumbnail: 'imgs/resources/documentaries/slay.jpg',
-                    embed: 'https://player.vimeo.com/video/733661096'
-                },
-                {
                     title: 'The Smell of Money',
                     label: 'Industrial farming and communities · Trailer',
                     description: 'Follows North Carolina communities confronting pollution associated with industrial hog farming.',
@@ -948,24 +956,24 @@ document.addEventListener('alpine:init', function () {
                 },
                 {
                     title: 'What the Health',
-                    label: 'Documentary trailer',
+                    label: 'Health & nutrition · Documentary trailer',
                     description: 'From the creators of Cowspiracy, this investigation examines diet, chronic disease and the influence of major health, food and pharmaceutical institutions.',
                     warning: 'Health claims in any documentary should be checked against current medical evidence and discussed with a qualified clinician when relevant.',
-                    thumbnail: 'https://img.youtube.com/vi/Jf44vLndiRM/hqdefault.jpg',
+                    thumbnail: 'imgs/resources/documentaries/what-the-health-preview.jpg',
                     embed: 'https://www.youtube-nocookie.com/embed/Jf44vLndiRM?rel=0'
                 },
                 { title: 'You Are What You Eat: A Twin Experiment', label: 'Nutrition and research · Netflix trailer', description: 'Follows identical twins participating in an eight-week study comparing dietary patterns.', warning: "", thumbnail: 'imgs/resources/documentaries/you-are-what-you-eat-a-twin-experiment.jpg', embed: "https://www.youtube-nocookie.com/embed/oygkWmXyOaM?rel=0" },
                 {
                     title: 'Christspiracy',
-                    label: 'Documentary trailer',
+                    label: 'Religion & ethics · Documentary trailer',
                     description: 'A documentary investigation into the relationship between religion, ethics and the ways human societies treat animals.',
-                    thumbnail: 'https://img.youtube.com/vi/17lo7W_ulPM/maxresdefault.jpg',
+                    thumbnail: 'imgs/resources/documentaries/christspiracy-preview.jpg',
                     embed: 'https://www.youtube-nocookie.com/embed/17lo7W_ulPM?rel=0'
                 },
-                { title: "Rowdy Girl Sanctuary", label: "Former cattle ranch \u00b7 Sanctuary", description: "Explore the story of a Texas cattle ranch transformed into a nonprofit sanctuary for formerly farmed animals.", warning: '', thumbnail: "https://img.youtube.com/vi/RrvZXyosYwA/hqdefault.jpg", externalUrl: "https://rowdygirlsanctuary.org/about/", embed: "https://www.youtube-nocookie.com/embed/RrvZXyosYwA?rel=0" },
-                { title: "Rancher Advocacy Program", label: "Rancher transitions \u00b7 Support", description: "A program helping ranching families explore livelihoods that do not depend on raising animals for slaughter.", warning: '', thumbnail: "https://img.youtube.com/vi/jCv13Fs2NvI/hqdefault.jpg", externalUrl: "https://rancheradvocacy.org/", embed: "https://www.youtube-nocookie.com/embed/jCv13Fs2NvI?rel=0" },
-                { title: "The Transfarmation Project", label: "Farm transitions \u00b7 Crops", description: "A farmer-support initiative exploring how animal-agriculture facilities can transition to producing crops for people.", warning: '', thumbnail: "https://img.youtube.com/vi/Jd9go7P5VoU/hqdefault.jpg", externalUrl: "https://thetransfarmationproject.org/", embed: "https://www.youtube-nocookie.com/embed/Jd9go7P5VoU?rel=0" },
-                { title: "Refarm\u2019d", label: "Dairy transitions \u00b7 Alternatives", description: "Explore a proposed transition model for dairy farmers involving plant-based beverages and animal sanctuary care.", warning: '', thumbnail: "https://img.youtube.com/vi/hvFTLZjYIGQ/hqdefault.jpg", externalUrl: "https://en.refarmd.com/services/farm-transition", embed: "https://www.youtube-nocookie.com/embed/hvFTLZjYIGQ?rel=0" }
+                { title: "Rowdy Girl Sanctuary", label: "Former cattle ranch \u00b7 Sanctuary", description: "Explore the story of a Texas cattle ranch transformed into a nonprofit sanctuary for formerly farmed animals.", warning: '', thumbnail: "imgs/resources/documentaries/rowdy-girl-sanctuary-preview.jpg", externalUrl: "https://rowdygirlsanctuary.org/about/", embed: "https://www.youtube-nocookie.com/embed/RrvZXyosYwA?rel=0" },
+                { title: "Rancher Advocacy Program", label: "Rancher transitions \u00b7 Support", description: "A program helping ranching families explore livelihoods that do not depend on raising animals for slaughter.", warning: '', thumbnail: "imgs/resources/documentaries/rancher-advocacy-program-preview.jpg", externalUrl: "https://rancheradvocacy.org/", embed: "https://www.youtube-nocookie.com/embed/jCv13Fs2NvI?rel=0" },
+                { title: "The Transfarmation Project", label: "Farm transitions \u00b7 Crops", description: "A farmer-support initiative exploring how animal-agriculture facilities can transition to producing crops for people.", warning: '', thumbnail: "imgs/resources/documentaries/the-transfarmation-project-preview.jpg", externalUrl: "https://thetransfarmationproject.org/", embed: "https://www.youtube-nocookie.com/embed/Jd9go7P5VoU?rel=0" },
+                { title: "Refarm\u2019d", label: "Dairy transitions \u00b7 Alternatives", description: "Explore a proposed transition model for dairy farmers involving plant-based beverages and animal sanctuary care.", warning: '', thumbnail: "imgs/resources/documentaries/refarm-u2019d-preview.jpg", externalUrl: "https://en.refarmd.com/services/farm-transition", embed: "https://www.youtube-nocookie.com/embed/hvFTLZjYIGQ?rel=0" }
             ],
             initialized: false,
             previousFocus: null,
@@ -1223,11 +1231,15 @@ document.addEventListener('alpine:init', function () {
                     return 'imgs/logo-512x512.png';
                 }
             },
+            get documentaryTopics() {
+                return ["All", ...new Set(this.resources.flatMap(resource => resource.topics || []))];
+            },
             get filteredResources() {
                 const q = this.normalizeSearchQuery(this.resourceQuery);
                 return this.resources.filter(resource => {
                     if (this.resourceCategory !== 'All' && resource.category !== this.resourceCategory)
                         return false;
+                    if (this.resourceCategory === "Documentaries" && this.documentaryTopic !== "All" && !(resource.topics || []).includes(this.documentaryTopic)) return false;
                     if (!q)
                         return true;
                     const searchable = [resource.title, resource.creator, resource.category, resource.format, resource.description, ...(resource.tags || [])]
@@ -15019,7 +15031,7 @@ function validateGoVeganData(data) {
         imageCredit: '3 Minute Movie · video thumbnail'
     });
     setExactImage(resources, 'resource-gary-yourofsky-speech', {
-        imageUrl: 'https://img.youtube.com/vi/U5hGQDLprA8/hqdefault.jpg',
+        imageUrl: 'imgs/resources/documentaries/the-most-important-speech-preview.jpg',
         imagePage: 'https://www.youtube.com/watch?v=U5hGQDLprA8',
         imageCredit: 'YouTube · official video thumbnail'
     });
@@ -15029,7 +15041,7 @@ function validateGoVeganData(data) {
         imageCredit: 'YouTube · Dominion video thumbnail'
     });
     setExactImage(resources, 'resource-what-the-health', {
-        imageUrl: 'https://img.youtube.com/vi/Jf44vLndiRM/hqdefault.jpg',
+        imageUrl: 'imgs/resources/documentaries/what-the-health-preview.jpg',
         imagePage: 'https://www.whatthehealthfilm.com/',
         imageCredit: 'YouTube · What the Health trailer thumbnail'
     });
@@ -15092,6 +15104,510 @@ function validateGoVeganData(data) {
         if (bi === -1)
             return -1;
         return ai - bi;
+    });
+    // Documentary topic catalog; films may belong to multiple topics.
+    resources.push(...[
+    {
+        "id": "resource-doc-maximum-tolerated-dose",
+        "title": "Maximum Tolerated Dose",
+        "creator": "Documentary filmmakers",
+        "category": "Documentaries",
+        "format": "Documentary · 2012",
+        "description": "Laboratory animal experimentation and the experiences of former laboratory workers.",
+        "url": "https://www.imdb.com/find/?q=Maximum%20Tolerated%20Dose",
+        "emoji": "🎬",
+        "free": false,
+        "graphic": true,
+        "contentWarning": "May contain disturbing material; preview before viewing.",
+        "tags": [
+            "documentary"
+        ],
+        "nativeArt": true,
+        "artKicker": "DOCUMENTARY · 2012",
+        "artMark": "FILM",
+        "availabilityNote": "Film lookup only; playback and poster not verified."
+    },
+    {
+        "id": "resource-doc-the-failed-experiment",
+        "title": "The Failed Experiment",
+        "creator": "Documentary filmmakers",
+        "category": "Documentaries",
+        "format": "Documentary · 2024",
+        "description": "Docuseries examining animal experiments and human-relevant research methods.",
+        "url": "https://www.imdb.com/find/?q=The%20Failed%20Experiment",
+        "emoji": "🎬",
+        "free": false,
+        "graphic": true,
+        "contentWarning": "May contain disturbing material; preview before viewing.",
+        "tags": [
+            "documentary"
+        ],
+        "nativeArt": true,
+        "artKicker": "DOCUMENTARY · 2024",
+        "artMark": "FILM",
+        "availabilityNote": "Film lookup only; playback and poster not verified."
+    },
+    {
+        "id": "resource-doc-dealing-dogs",
+        "title": "Dealing Dogs",
+        "creator": "Documentary filmmakers",
+        "category": "Documentaries",
+        "format": "Documentary · 2006",
+        "description": "Investigation of dogs supplied to research laboratories.",
+        "url": "https://www.imdb.com/find/?q=Dealing%20Dogs",
+        "emoji": "🎬",
+        "free": false,
+        "graphic": true,
+        "contentWarning": "May contain disturbing material; preview before viewing.",
+        "tags": [
+            "documentary"
+        ],
+        "nativeArt": true,
+        "artKicker": "DOCUMENTARY · 2006",
+        "artMark": "FILM",
+        "availabilityNote": "Film lookup only; playback and poster not verified."
+    },
+    {
+        "id": "resource-doc-behind-the-mask",
+        "title": "Behind the Mask",
+        "creator": "Documentary filmmakers",
+        "category": "Documentaries",
+        "format": "Documentary · 2006",
+        "description": "Animal liberation activism and the controversy surrounding direct action.",
+        "url": "https://www.imdb.com/find/?q=Behind%20the%20Mask",
+        "emoji": "🎬",
+        "free": false,
+        "graphic": true,
+        "contentWarning": "May contain disturbing material; preview before viewing.",
+        "tags": [
+            "documentary"
+        ],
+        "nativeArt": true,
+        "artKicker": "DOCUMENTARY · 2006",
+        "artMark": "FILM",
+        "availabilityNote": "Film lookup only; playback and poster not verified."
+    },
+    {
+        "id": "resource-doc-if-a-tree-falls-a-story-of-the-earth-liberation-front",
+        "title": "If a Tree Falls: A Story of the Earth Liberation Front",
+        "creator": "Documentary filmmakers",
+        "category": "Documentaries",
+        "format": "Documentary · 2011",
+        "description": "Environmental activism, property destruction and terrorism-related prosecution; adjacent context rather than an animal rights film.",
+        "url": "https://www.imdb.com/find/?q=If%20a%20Tree%20Falls%3A%20A%20Story%20of%20the%20Earth%20Liberation%20Front",
+        "emoji": "🎬",
+        "free": false,
+        "graphic": true,
+        "contentWarning": "May contain disturbing material; preview before viewing.",
+        "tags": [
+            "documentary"
+        ],
+        "nativeArt": true,
+        "artKicker": "DOCUMENTARY · 2011",
+        "artMark": "FILM",
+        "availabilityNote": "Film lookup only; playback and poster not verified."
+    },
+    {
+        "id": "resource-doc-unlocking-the-cage",
+        "title": "Unlocking the Cage",
+        "creator": "Documentary filmmakers",
+        "category": "Documentaries",
+        "format": "Documentary · 2016",
+        "description": "Legal efforts to obtain rights for captive non-human animals.",
+        "url": "https://www.imdb.com/find/?q=Unlocking%20the%20Cage",
+        "emoji": "🎬",
+        "free": false,
+        "graphic": true,
+        "contentWarning": "May contain disturbing material; preview before viewing.",
+        "tags": [
+            "documentary"
+        ],
+        "nativeArt": true,
+        "artKicker": "DOCUMENTARY · 2016",
+        "artMark": "FILM",
+        "availabilityNote": "Film lookup only; playback and poster not verified."
+    },
+    {
+        "id": "resource-doc-blinders",
+        "title": "Blinders",
+        "creator": "Documentary filmmakers",
+        "category": "Documentaries",
+        "format": "Documentary · 2008",
+        "description": "Horse-drawn carriage industry.",
+        "url": "https://www.imdb.com/find/?q=Blinders",
+        "emoji": "🎬",
+        "free": false,
+        "graphic": true,
+        "contentWarning": "May contain disturbing material; preview before viewing.",
+        "tags": [
+            "documentary"
+        ],
+        "nativeArt": true,
+        "artKicker": "DOCUMENTARY · 2008",
+        "artMark": "FILM",
+        "availabilityNote": "Film lookup only; playback and poster not verified."
+    },
+    {
+        "id": "resource-doc-gods-in-shackles",
+        "title": "Gods in Shackles",
+        "creator": "Documentary filmmakers",
+        "category": "Documentaries",
+        "format": "Documentary · 2016",
+        "description": "Captive elephants used in religious festivals.",
+        "url": "https://www.imdb.com/find/?q=Gods%20in%20Shackles",
+        "emoji": "🎬",
+        "free": false,
+        "graphic": true,
+        "contentWarning": "May contain disturbing material; preview before viewing.",
+        "tags": [
+            "documentary"
+        ],
+        "nativeArt": true,
+        "artKicker": "DOCUMENTARY · 2016",
+        "artMark": "FILM",
+        "availabilityNote": "Film lookup only; playback and poster not verified."
+    },
+    {
+        "id": "resource-doc-lion-ark",
+        "title": "Lion Ark",
+        "creator": "Documentary filmmakers",
+        "category": "Documentaries",
+        "format": "Documentary · 2013",
+        "description": "Rescue of lions from circuses.",
+        "url": "https://www.imdb.com/find/?q=Lion%20Ark",
+        "emoji": "🎬",
+        "free": false,
+        "graphic": true,
+        "contentWarning": "May contain disturbing material; preview before viewing.",
+        "tags": [
+            "documentary"
+        ],
+        "nativeArt": true,
+        "artKicker": "DOCUMENTARY · 2013",
+        "artMark": "FILM",
+        "availabilityNote": "Film lookup only; playback and poster not verified."
+    },
+    {
+        "id": "resource-doc-madonna-of-the-mills",
+        "title": "Madonna of the Mills",
+        "creator": "Documentary filmmakers",
+        "category": "Documentaries",
+        "format": "Documentary · 2011",
+        "description": "Commercial dog breeding and puppy mills.",
+        "url": "https://www.imdb.com/find/?q=Madonna%20of%20the%20Mills",
+        "emoji": "🎬",
+        "free": false,
+        "graphic": true,
+        "contentWarning": "May contain disturbing material; preview before viewing.",
+        "tags": [
+            "documentary"
+        ],
+        "nativeArt": true,
+        "artKicker": "DOCUMENTARY · 2011",
+        "artMark": "FILM",
+        "availabilityNote": "Film lookup only; playback and poster not verified."
+    },
+    {
+        "id": "resource-doc-the-shadow-trade",
+        "title": "The Shadow Trade",
+        "creator": "Documentary filmmakers",
+        "category": "Documentaries",
+        "format": "Documentary · 2016",
+        "description": "Dog trafficking in Southeast Asia.",
+        "url": "https://www.imdb.com/find/?q=The%20Shadow%20Trade",
+        "emoji": "🎬",
+        "free": false,
+        "graphic": true,
+        "contentWarning": "May contain disturbing material; preview before viewing.",
+        "tags": [
+            "documentary"
+        ],
+        "nativeArt": true,
+        "artKicker": "DOCUMENTARY · 2016",
+        "artMark": "FILM",
+        "availabilityNote": "Film lookup only; playback and poster not verified."
+    },
+    {
+        "id": "resource-doc-the-elephant-in-the-living-room",
+        "title": "The Elephant in the Living Room",
+        "creator": "Documentary filmmakers",
+        "category": "Documentaries",
+        "format": "Documentary · 2010",
+        "description": "Exotic animals kept as pets.",
+        "url": "https://www.imdb.com/find/?q=The%20Elephant%20in%20the%20Living%20Room",
+        "emoji": "🎬",
+        "free": false,
+        "graphic": true,
+        "contentWarning": "May contain disturbing material; preview before viewing.",
+        "tags": [
+            "documentary"
+        ],
+        "nativeArt": true,
+        "artKicker": "DOCUMENTARY · 2010",
+        "artMark": "FILM",
+        "availabilityNote": "Film lookup only; playback and poster not verified."
+    },
+    {
+        "id": "resource-doc-sharkwater",
+        "title": "Sharkwater",
+        "creator": "Documentary filmmakers",
+        "category": "Documentaries",
+        "format": "Documentary · 2006",
+        "description": "Shark finning and marine conservation.",
+        "url": "https://www.imdb.com/find/?q=Sharkwater",
+        "emoji": "🎬",
+        "free": false,
+        "graphic": true,
+        "contentWarning": "May contain disturbing material; preview before viewing.",
+        "tags": [
+            "documentary"
+        ],
+        "nativeArt": true,
+        "artKicker": "DOCUMENTARY · 2006",
+        "artMark": "FILM",
+        "availabilityNote": "Film lookup only; playback and poster not verified."
+    },
+    {
+        "id": "resource-doc-racing-extinction",
+        "title": "Racing Extinction",
+        "creator": "Documentary filmmakers",
+        "category": "Documentaries",
+        "format": "Documentary · 2015",
+        "description": "Wildlife trade and biodiversity loss.",
+        "url": "https://www.imdb.com/find/?q=Racing%20Extinction",
+        "emoji": "🎬",
+        "free": false,
+        "graphic": true,
+        "contentWarning": "May contain disturbing material; preview before viewing.",
+        "tags": [
+            "documentary"
+        ],
+        "nativeArt": true,
+        "artKicker": "DOCUMENTARY · 2015",
+        "artMark": "FILM",
+        "availabilityNote": "Film lookup only; playback and poster not verified."
+    },
+    {
+        "id": "resource-doc-the-emotional-world-of-farm-animals",
+        "title": "The Emotional World of Farm Animals",
+        "creator": "Documentary filmmakers",
+        "category": "Documentaries",
+        "format": "Documentary · 2004",
+        "description": "Behavior and emotional lives of farmed animals.",
+        "url": "https://www.imdb.com/find/?q=The%20Emotional%20World%20of%20Farm%20Animals",
+        "emoji": "🎬",
+        "free": false,
+        "graphic": true,
+        "contentWarning": "May contain disturbing material; preview before viewing.",
+        "tags": [
+            "documentary"
+        ],
+        "nativeArt": true,
+        "artKicker": "DOCUMENTARY · 2004",
+        "artMark": "FILM",
+        "availabilityNote": "Film lookup only; playback and poster not verified."
+    },
+    {
+        "id": "resource-doc-the-animals-film",
+        "title": "The Animals Film",
+        "creator": "Documentary filmmakers",
+        "category": "Documentaries",
+        "format": "Documentary · 1981",
+        "description": "Historical survey of human uses of animals.",
+        "url": "https://www.imdb.com/find/?q=The%20Animals%20Film",
+        "emoji": "🎬",
+        "free": false,
+        "graphic": true,
+        "contentWarning": "May contain disturbing material; preview before viewing.",
+        "tags": [
+            "documentary"
+        ],
+        "nativeArt": true,
+        "artKicker": "DOCUMENTARY · 1981",
+        "artMark": "FILM",
+        "availabilityNote": "Film lookup only; playback and poster not verified."
+    }
+]);
+    const documentaryTopicsByTitle = {
+    "Maximum Tolerated Dose": [
+        "Animal testing"
+    ],
+    "The Failed Experiment": [
+        "Animal testing"
+    ],
+    "Dealing Dogs": [
+        "Animal testing"
+    ],
+    "Behind the Mask": [
+        "Activism & legal repression"
+    ],
+    "If a Tree Falls: A Story of the Earth Liberation Front": [
+        "Activism & legal repression"
+    ],
+    "The Animal People": [
+        "Activism & legal repression"
+    ],
+    "Unlocking the Cage": [
+        "Activism & legal repression"
+    ],
+    "Blinders": [
+        "Entertainment & working animals"
+    ],
+    "Gods in Shackles": [
+        "Entertainment & working animals"
+    ],
+    "Lion Ark": [
+        "Entertainment & working animals"
+    ],
+    "Blackfish": [
+        "Entertainment & working animals",
+        "Marine exploitation"
+    ],
+    "The Cove": [
+        "Entertainment & working animals",
+        "Marine exploitation"
+    ],
+    "Madonna of the Mills": [
+        "Companion animals & trafficking"
+    ],
+    "The Shadow Trade": [
+        "Companion animals & trafficking"
+    ],
+    "The Elephant in the Living Room": [
+        "Companion animals & trafficking"
+    ],
+    "Sharkwater": [
+        "Marine exploitation",
+        "Wildlife & habitat"
+    ],
+    "Seaspiracy": [
+        "Marine exploitation"
+    ],
+    "Racing Extinction": [
+        "Wildlife & habitat"
+    ],
+    "Cowspiracy": [
+        "Wildlife & habitat"
+    ],
+    "Eating Our Way to Extinction": [
+        "Wildlife & habitat"
+    ],
+    "The Emotional World of Farm Animals": [
+        "Sentience & ethics"
+    ],
+    "The Animals Film": [
+        "Sentience & ethics",
+        "Animal testing"
+    ],
+    "Speciesism: The Movie": [
+        "Sentience & ethics"
+    ],
+    "Earthlings": [
+        "Sentience & ethics",
+        "Clothing & materials",
+        "Animal agriculture",
+        "Animal testing"
+    ],
+    "Dominion": [
+        "Sentience & ethics",
+        "Clothing & materials",
+        "Animal agriculture",
+        "Animal testing"
+    ],
+    "The Ghosts in Our Machine": [
+        "Sentience & ethics",
+        "Animal testing"
+    ],
+    "The Witness": [
+        "Sentience & ethics"
+    ],
+    "Christspiracy": [
+        "Sentience & ethics"
+    ],
+    "SLAY": [
+        "Clothing & materials"
+    ],
+    "Milked": [
+        "Animal agriculture"
+    ],
+    "Eating Animals": [
+        "Animal agriculture"
+    ],
+    "Hogwood: A Modern Horror Story": [
+        "Animal agriculture"
+    ],
+    "Pignorant": [
+        "Animal agriculture"
+    ],
+    "Lucent": [
+        "Animal agriculture"
+    ],
+    "Food for Profit": [
+        "Animal agriculture"
+    ],
+    "Land of Hope and Glory": [
+        "Animal agriculture"
+    ],
+    "3 Minute Movie": [
+        "Animal agriculture"
+    ],
+    "Food, Inc. 2": [
+        "Animal agriculture"
+    ],
+    "The Smell of Money": [
+        "Animal agriculture"
+    ],
+    "The End of Medicine": [
+        "Animal agriculture"
+    ],
+    "The End of Meat": [
+        "Alternatives & sanctuaries"
+    ],
+    "Live and Let Live": [
+        "Alternatives & sanctuaries"
+    ],
+    "Peaceable Kingdom: The Journey Home": [
+        "Alternatives & sanctuaries"
+    ],
+    "73 Cows": [
+        "Alternatives & sanctuaries"
+    ],
+    "The Last Pig": [
+        "Alternatives & sanctuaries"
+    ],
+    "Punk Rock Vegan Movie": [
+        "Alternatives & sanctuaries"
+    ],
+    "Forks Over Knives": [
+        "Health & nutrition"
+    ],
+    "Vegucated": [
+        "Health & nutrition"
+    ],
+    "H.O.P.E. What You Eat Matters": [
+        "Health & nutrition"
+    ],
+    "PlantPure Nation": [
+        "Health & nutrition"
+    ],
+    "Eating You Alive": [
+        "Health & nutrition"
+    ],
+    "You Are What You Eat: A Twin Experiment": [
+        "Health & nutrition"
+    ],
+    "What the Health": [
+        "Health & nutrition"
+    ],
+    "The Game Changers": [
+        "Health & nutrition"
+    ]
+};
+    resources.forEach(resource => {
+        if (resource.category === "Documentaries") {
+            resource.topics = documentaryTopicsByTitle[resource.title] || ["Other documentaries"];
+            resource.tags = [...new Set([...(resource.tags || []), ...resource.topics])];
+        }
     });
     const resourceFallbackAccents = ['#7ba98a', '#d4a853', '#d96c5a', '#68aee8', '#c8df64', '#e88970'];
     resources.forEach((resource, index) => {
@@ -15162,13 +15678,21 @@ function validateGoVeganData(data) {
         resource.imageStorage = "local";
         resource.imageAlt = resource.title + " documentary poster";
     });
+    // BEGIN RESOURCE PREVIEW SYNC
+    const syncedDocumentaryImages = {"3 Minute Movie": "imgs/resources/documentaries/three-minute-movie.jpg", "Dominion": "imgs/resources/resource-dominion.jpg", "What the Health": "imgs/resources/documentaries/what-the-health-preview.jpg", "Forks Over Knives": "imgs/resources/documentaries/forks-over-knives.jpg", "Vegucated": "imgs/resources/documentaries/vegucated.jpg", "Milked": "imgs/resources/documentaries/milked.jpg", "Eating Animals": "imgs/resources/documentaries/eating-animals.jpg", "The End of Meat": "imgs/resources/documentaries/the-end-of-meat.jpg", "Live and Let Live": "imgs/resources/documentaries/live-and-let-live.jpg", "The Ghosts in Our Machine": "imgs/resources/documentaries/the-ghosts-in-our-machine.jpg", "Peaceable Kingdom: The Journey Home": "imgs/resources/documentaries/peaceable-kingdom-the-journey-home.jpg", "73 Cows": "imgs/resources/documentaries/73-cows.jpg", "SLAY": "imgs/resources/documentaries/slay.jpg", "H.O.P.E. What You Eat Matters": "imgs/resources/documentaries/h-o-p-e-what-you-eat-matters.jpg", "PlantPure Nation": "imgs/resources/documentaries/plantpure-nation.jpg", "Eating You Alive": "imgs/resources/documentaries/eating-you-alive.jpg", "You Are What You Eat: A Twin Experiment": "imgs/resources/documentaries/you-are-what-you-eat-a-twin-experiment.jpg", "The Smell of Money": "imgs/resources/documentaries/the-smell-of-money.jpg", "The End of Medicine": "imgs/resources/documentaries/the-end-of-medicine.jpg", "The Cove": "imgs/resources/documentaries/the-cove.jpg", "Blackfish": "imgs/resources/documentaries/blackfish.jpg", "Hogwood: A Modern Horror Story": "imgs/resources/documentaries/hogwood-a-modern-horror-story.jpg", "Pignorant": "imgs/resources/documentaries/pignorant.jpg", "Lucent": "imgs/resources/documentaries/lucent.jpg", "The Animal People": "imgs/resources/documentaries/the-animal-people.jpg", "The Witness": "imgs/resources/documentaries/the-witness.jpg", "Punk Rock Vegan Movie": "imgs/resources/documentaries/punk-rock-vegan-movie.jpg", "Food for Profit": "imgs/resources/documentaries/food-for-profit.jpg", "Earthlings": "imgs/resources/resource-earthlings.jpg", "Cowspiracy": "imgs/resources/resource-cowspiracy.jpg", "Land of Hope and Glory": "imgs/resources/documentaries/land-of-hope-and-glory-preview.jpg", "Seaspiracy": "imgs/resources/documentaries/seaspiracy-preview.jpg", "Christspiracy": "imgs/resources/documentaries/christspiracy-preview.jpg", "Eating Our Way to Extinction": "imgs/resources/documentaries/eating-our-way-to-extinction.jpg", "The Game Changers": "imgs/resources/documentaries/the-game-changers.jpg", "Speciesism: The Movie": "imgs/resources/documentaries/speciesism-the-movie.jpg", "The Last Pig": "imgs/resources/documentaries/the-last-pig.jpg", "Food, Inc. 2": "imgs/resources/documentaries/food-inc-2.jpg", "Maximum Tolerated Dose": "imgs/resources/documentaries/maximum-tolerated-dose-preview.jpg", "Dealing Dogs": "imgs/resources/documentaries/dealing-dogs-preview.jpg", "Behind the Mask": "imgs/resources/documentaries/behind-the-mask-preview.jpg", "Lion Ark": "imgs/resources/documentaries/lion-ark-preview.jpg", "Madonna of the Mills": "imgs/resources/documentaries/madonna-of-the-mills-preview.jpg"};
+    resources.forEach(resource => {
+        const image = syncedDocumentaryImages[resource.title];
+        if (resource.category !== "Documentaries" || !image) return;
+        Object.assign(resource, {imageUrl: image, fallbackImageUrl: image, nativeArt: false, imageFailed: false, imageStorage: "local", imageAlt: resource.title + " documentary artwork"});
+    });
+    // END RESOURCE PREVIEW SYNC
     const originalResourceArtworkIds = new Set([
         'resource-vegan-society-guide', 'resource-pcrm-starter-kit', 'resource-vegan-starter-book',
         'resource-animal-liberation-now', 'resource-nih-b12', 'resource-vegan-society-nutrition',
         'resource-food-footprints', 'resource-ted-melanie-joy', 'resource-animal-ethics'
     ]);
     resources.forEach(resource => {
-        resource.imageRightsBasis = originalResourceArtworkIds.has(resource.id)
+        resource.imageRightsBasis = resource.availabilityNote ? 'original-go-vegan-title-card' : originalResourceArtworkIds.has(resource.id)
             ? 'original-go-vegan-artwork'
             : 'official-source-promotional-or-editorial-thumbnail';
     });

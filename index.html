@@ -167,10 +167,10 @@ ALPINE APP
  <section class="gv3-opening" aria-labelledby="gv3-title"><div class="gv3-opening-inner"><span class="gv3-kicker">Every second counts</span><h1 id="gv3-title">You Have<span>a Choice.</span><em>They Don’t.</em></h1><p class="gv32-question">If you don’t need to use animals, why do it at all?</p><div class="gv3-count"><div class="gv3-live">Since you opened this page</div><strong x-text="formatImpactNumber(animalsKilledSinceOpen)">0</strong><p class="gv3-count-label">land animals killed for food</p><button type="button" class="gv3-source" @click="navigate('impact')">How this estimate works ↗</button><p class="gv32-rate"><span x-text="formatImpactNumber(impactPer('second'))"></span> lives every second</p></div>
 <div class="gv32-actions"><button type="button" @click="navigate('journey')">Stop funding it</button><button type="button" @click="document.getElementById('home-cinema-title').scrollIntoView({block:'start',behavior:'smooth'})">Face what you fund ↓</button></div></div></section>
  <section aria-labelledby="home-cinema-title" class="home-cinema">
-<div class="gv3-film-head"><span class="gv3-kicker">02 / Witness</span><h2 id="home-cinema-title">See for yourself.</h2><p>What happens when we look behind the label?</p></div>
+<div class="gv3-film-head"><span class="gv3-kicker">02 / Witness</span><h2 id="home-cinema-title">See for yourself.</h2><p>Animal exploitation goes beyond food. Explore the industries, the individuals and the people challenging these systems.</p></div>
 <div class="cinema-stage">
-<div class="cinema-copy"><span class="gv3-kicker">Selected film</span><h3 x-text="homeVideo.title"></h3><p class="film-summary" x-text="homeVideoIndex === 0 ? 'Three minutes. Your choice.' : homeVideo.description"></p><small class="cinema-warning" x-show="homeVideo.warning" x-text="homeVideo.warning"></small></div>
-<button :aria-label="(homeVideo.embed ? 'Play ' : 'Explore ') + homeVideo.title" @click="openHomeVideo()" class="cinema-poster" type="button"><img :alt="homeVideo.title + ' preview'" :src="homeVideo.thumbnail" decoding="async" loading="lazy"/><span aria-hidden="true" class="cinema-poster-shade"></span><span aria-hidden="true" class="cinema-play">▶</span></button>
+<div class="cinema-copy"><span class="gv3-kicker" x-text="homeVideo.label">Selected film</span><h3 x-text="homeVideo.title"></h3><p class="film-summary" x-text="homeVideoIndex === 0 ? 'Three minutes. Your choice.' : homeVideo.description"></p><small class="cinema-warning" x-show="homeVideo.warning" x-text="homeVideo.warning"></small></div>
+<button :aria-label="(homeVideo.informationOnly ? 'Film information: ' : homeVideo.embed ? 'Play ' : 'Explore ') + homeVideo.title" @click="openHomeVideo()" class="cinema-poster" type="button"><img :alt="homeVideo.title + ' preview'" :src="homeVideo.thumbnail" decoding="async" loading="lazy"/><span aria-hidden="true" class="cinema-poster-shade"></span><span aria-hidden="true" class="cinema-play" x-text="homeVideo.informationOnly ? '↗' : '▶'">▶</span></button>
 </div>
 <div aria-label="Film navigation" class="film-navigation"><button @click="shiftHomeVideo(-1)" aria-label="Previous film" type="button">←</button><span x-text="(homeVideoIndex + 1) + ' / ' + homeVideos.length"></span><button @click="shiftHomeVideo(1)" aria-label="Next film" type="button">→</button></div>
 <div aria-label="Swipe to browse films" class="cinema-thumbnails"><template :key="'thumb-' + video.title" x-for="(video, index) in homeVideos"><button :aria-label="'Select ' + video.title" :aria-pressed="homeVideoIndex === index" :class="{'active': homeVideoIndex === index}" @click="selectHomeVideo(index)" type="button"><img :src="video.thumbnail" alt="" decoding="async" loading="lazy"/><span x-text="video.title"></span></button></template></div>
@@ -798,7 +798,12 @@ ALPINE APP
                 <button type="button" @click="resourceCategory = category" class="filter-chip" :class="{'active': resourceCategory === category}" x-text="category"></button>
               </template>
             </div>
-                            <div class="resource-size-toolbar" x-init="restoreResourceCardSize()" aria-label="Resource card display size">
+                            <div x-show="resourceCategory === 'Documentaries'" class="filter-row resource-filters" aria-label="Documentary topics">
+                  <template x-for="topic in documentaryTopics" :key="topic">
+                    <button type="button" class="filter-chip" :class="{'active': documentaryTopic === topic}" :aria-pressed="documentaryTopic === topic" @click="documentaryTopic = topic" x-text="topic === 'All' ? 'All topics' : topic"></button>
+                  </template>
+                </div>
+                <div class="resource-size-toolbar" x-init="restoreResourceCardSize()" aria-label="Resource card display size">
                   <span class="resource-size-label">Card size</span>
                   <div class="resource-size-options" role="group" aria-label="Choose resource card size">
                     <button type="button" class="resource-size-button" :class="{'active': resourceCardSize === 'compact'}" :aria-pressed="resourceCardSize === 'compact'" @click="setResourceCardSize('compact')">Compact</button>
@@ -831,10 +836,11 @@ ALPINE APP
                   <p class="resource-creator" x-text="resource.creator + ' · ' + resource.format"></p>
                   <p class="resource-description" x-text="resource.description"></p>
                   <div x-show="resource.contentWarning" class="resource-content-warning"><strong>Content note:</strong> <span x-text="resource.contentWarning"></span></div>
+                  <p x-show="resource.availabilityNote" class="resource-creator" x-text="resource.availabilityNote"></p>
                   <div class="resource-tags">
                     <template x-for="tag in (resource.tags || []).slice(0, 4)" :key="tag"><span x-text="tag"></span></template>
                   </div>
-                  <a :href="resource.url" :target="resource.download ? null : '_blank'" :rel="resource.download ? null : 'noopener noreferrer'" :download="resource.download ? 'psychological_philosophical_terminology_reference.pdf' : null" class="resource-open-link"><span x-text="resource.download ? 'Download PDF' : 'Open resource'"></span><span aria-hidden="true" x-text="resource.download ? '↓' : '↗'"></span></a>
+                  <a :href="resource.url" :target="resource.download ? null : '_blank'" :rel="resource.download ? null : 'noopener noreferrer'" :download="resource.download ? 'psychological_philosophical_terminology_reference.pdf' : null" class="resource-open-link"><span x-text="resource.download ? 'Download PDF' : (resource.availabilityNote ? 'Find film' : 'Open resource')"></span><span aria-hidden="true" x-text="resource.download ? '↓' : '↗'"></span></a>
                 </article>
               </template>
             </div>
